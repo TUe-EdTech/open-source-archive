@@ -1,6 +1,8 @@
 # TU/e EdTech Open Source Archive
-
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+<br>
 *Archived Educational Technologies from Eindhoven University of Technology*
+
 
 This repository serves as a **permanent archive** for Educational Technology (EdTech) projects developed at **TU/e (Eindhoven University of Technology)** that are no longer actively maintained. These projects were created under the **DRIVE** program and other TU/e initiatives, and are archived here.
 
