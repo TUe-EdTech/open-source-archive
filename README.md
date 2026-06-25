@@ -26,27 +26,21 @@ This repository serves as a **permanent archive** for Educational Technology (Ed
 
 ### AI in education
 - **[Project name]()** – Project description LOREM IPSUM
-- **[Project name]()** – Project description LOREM IPSUM
 
 ### E-assessment
-- **[Project name]()** – Project description LOREM IPSUM
-- **[Project name]()** – Project description LOREM IPSUM
-  
+No projects yet
+
 ### Learning Analytics
-- **[Project name]()** – Project description LOREM IPSUM
-- **[Project name]()** – Project description LOREM IPSUM
+No projects yet
 
 ### Virtualization
-- **[Project name]()** – Project description LOREM IPSUM
-- **[Project name]()** – Project description LOREM IPSUM
+No projects yet
 
 ### Flexibilization
-- **[Project name]()** – Project description LOREM IPSUM
-- **[Project name]()** – Project description LOREM IPSUM
+No projects yet
 
 ### Other
-- **[Project name]()** – Project description LOREM IPSUM
-- **[Project name]()** – Project description LOREM IPSUM
+No projects yet
 
 <br>
 
@@ -65,5 +59,5 @@ This repository serves as a **permanent archive** for Educational Technology (Ed
 
 ## Contact
 - **Questions?** Email [DRIVE](mailto:k.m.a.aarts@tue.nl) or open a discussion.
-- **Suggestions?** Open a [discussion](https://github.com/TUe-EdTech/awesome-tue-edtech/discussions).
+- **Suggestions?** Open a [discussion](https://github.com/TUe-EdTech/open-source-archive/discussions).
 
