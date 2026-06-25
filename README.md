@@ -51,6 +51,7 @@ This repository serves as a **permanent archive** for Educational Technology (Ed
 <br>
 
 ## How to Add to This List
+*Most projects present in this repository are added to this list manually by the maintainers of this page. Projects which are archived and should be preserved and shared can be added to this list by following these steps:*
 1. **Fork this repository** and edit `README.md`.
 2. **Add your tool** to the appropriate category (follow the format above).
 3. **Open a pull request** with your changes.
