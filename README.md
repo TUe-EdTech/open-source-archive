@@ -6,6 +6,8 @@
 
 This repository serves as a **permanent archive** for Educational Technology (EdTech) projects developed at **TU/e (Eindhoven University of Technology)** that are no longer actively maintained. These projects were created under the **DRIVE** program and other TU/e initiatives, and are archived here.
 
+Note that every project listed here has its own license. Please check each project’s repository for details.
+
 > **Part of the [TU/e EdTech](https://github.com/TUe-EdTech) organization**
 > Maintained by [DRIVE](https://drive.tue.nl/drive)
 
