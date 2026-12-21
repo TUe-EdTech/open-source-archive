@@ -27,7 +27,7 @@ Note that every project listed here has its own license. Please check each proje
 ## Projects
 
 ### AI in education
-- **[Project name]()** – Project description LOREM IPSUM
+No projects yet
 
 ### E-assessment
 No projects yet
